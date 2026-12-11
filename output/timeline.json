@@ -1,0 +1,882 @@
+{
+  "video_title": "Todos los Sesgos Cognitivos que Engañan tu Cerebro",
+  "total_duration": 322.28,
+  "scenes": [
+    {
+      "id": "00_intro",
+      "chapter": "INTRO",
+      "title": "TU CEREBRO TE MIENTE",
+      "badge": "Atajos mentales = Sesgos cognitivos",
+      "example": "14 trampas que usas todos los días sin darte cuenta",
+      "accent_color": "#E63946",
+      "image_file": "00_intro.png",
+      "start": 0.0,
+      "duration": 20.324,
+      "narration_offset": 0.55,
+      "narration_duration": 19.224,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\00_intro.wav",
+      "cues": [
+        {
+          "text": "Tu cerebro cree que es una supercomputadora",
+          "start": 0.097,
+          "end": 2.22
+        },
+        {
+          "text": "súper racional pero en realidad es un",
+          "start": 2.232,
+          "end": 4.248
+        },
+        {
+          "text": "flojo que toma atajos todo el día",
+          "start": 4.26,
+          "end": 6.041
+        },
+        {
+          "text": "para ahorrar energía A esos atajos los",
+          "start": 6.052,
+          "end": 9.057
+        },
+        {
+          "text": "llamamos sesgos cognitivos y están hackeando tus",
+          "start": 9.068,
+          "end": 11.674
+        },
+        {
+          "text": "decisiones ahora mismo Aquí tienes los catorce",
+          "start": 11.686,
+          "end": 15.035
+        },
+        {
+          "text": "sesgos que más engañan tu mente explicados",
+          "start": 15.047,
+          "end": 17.641
+        },
+        {
+          "text": "súper fácil",
+          "start": 17.653,
+          "end": 18.384
+        }
+      ]
+    },
+    {
+      "id": "01_confirmacion",
+      "chapter": "01 / 14",
+      "title": "Sesgo de Confirmación",
+      "badge": "Solo escuchas lo que te da la razón",
+      "example": "Ejemplo: Googlear 'por qué tengo razón' en una discusión",
+      "accent_color": "#E63946",
+      "image_file": "01_confirmacion.png",
+      "start": 20.324,
+      "duration": 21.092,
+      "narration_offset": 0.55,
+      "narration_duration": 19.992,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\01_confirmacion.wav",
+      "cues": [
+        {
+          "text": "Número uno el sesgo de confirmación Cuando",
+          "start": 0.097,
+          "end": 3.573
+        },
+        {
+          "text": "ya crees algo tu cerebro se convierte",
+          "start": 3.585,
+          "end": 5.767
+        },
+        {
+          "text": "en un abogado tramposo Solo busca pruebas",
+          "start": 5.778,
+          "end": 8.856
+        },
+        {
+          "text": "que confirmen tu idea e ignora por",
+          "start": 8.868,
+          "end": 10.708
+        },
+        {
+          "text": "completo las que te contradicen Por eso",
+          "start": 10.719,
+          "end": 13.467
+        },
+        {
+          "text": "dos personas pueden leer la misma noticia",
+          "start": 13.479,
+          "end": 15.672
+        },
+        {
+          "text": "y salir todavía más convencidas de cosas",
+          "start": 15.684,
+          "end": 17.983
+        },
+        {
+          "text": "totalmente opuestas",
+          "start": 17.995,
+          "end": 19.175
+        }
+      ]
+    },
+    {
+      "id": "02_dunning_kruger",
+      "chapter": "02 / 14",
+      "title": "Efecto Dunning-Kruger",
+      "badge": "Menos sabes = Más experto te crees",
+      "example": "Ejemplo: Ver un video de 5 minutos y dar cátedra en la cena",
+      "accent_color": "#F77F00",
+      "image_file": "02_dunning_kruger.png",
+      "start": 41.416,
+      "duration": 19.964,
+      "narration_offset": 0.55,
+      "narration_duration": 18.864,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\02_dunning_kruger.wav",
+      "cues": [
+        {
+          "text": "Número dos el efecto Dunning-Kruger Básicamente cuanto",
+          "start": 0.097,
+          "end": 4.34
+        },
+        {
+          "text": "menos sabes de un tema más fácil",
+          "start": 4.351,
+          "end": 6.392
+        },
+        {
+          "text": "te parece y más experto te sientes",
+          "start": 6.403,
+          "end": 8.455
+        },
+        {
+          "text": "El que vio un tutorial ayer habla",
+          "start": 9.269,
+          "end": 10.837
+        },
+        {
+          "text": "con total seguridad mientras el experto con",
+          "start": 10.849,
+          "end": 13.314
+        },
+        {
+          "text": "diez años de experiencia duda de todo",
+          "start": 13.325,
+          "end": 15.307
+        },
+        {
+          "text": "porque sí entiende lo complicado que es",
+          "start": 15.59,
+          "end": 17.441
+        },
+        {
+          "text": "el asunto",
+          "start": 17.453,
+          "end": 18.042
+        }
+      ]
+    },
+    {
+      "id": "03_costo_hundido",
+      "chapter": "03 / 14",
+      "title": "Falacia del Costo Hundido",
+      "badge": "No sueltas algo malo por lo que ya invertiste",
+      "example": "Ejemplo: Terminar una película horrible solo porque pagaste el boleto",
+      "accent_color": "#3A86FF",
+      "image_file": "03_costo_hundido.png",
+      "start": 61.38,
+      "duration": 19.58,
+      "narration_offset": 0.55,
+      "narration_duration": 18.48,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\03_costo_hundido.wav",
+      "cues": [
+        {
+          "text": "Número tres la falacia del costo hundido",
+          "start": 0.097,
+          "end": 2.668
+        },
+        {
+          "text": "Es seguir metiendo tiempo dinero o energía",
+          "start": 3.479,
+          "end": 6.038
+        },
+        {
+          "text": "en algo que ya sabes que no",
+          "start": 6.05,
+          "end": 7.406
+        },
+        {
+          "text": "funciona solo porque ya invertiste demasiado Te",
+          "start": 7.417,
+          "end": 11.085
+        },
+        {
+          "text": "quedas en una película malísima porque pagaste",
+          "start": 11.097,
+          "end": 13.396
+        },
+        {
+          "text": "la entrada o sigues en un proyecto",
+          "start": 13.408,
+          "end": 15.33
+        },
+        {
+          "text": "roto para no sentir que perdiste el",
+          "start": 15.342,
+          "end": 17.158
+        },
+        {
+          "text": "pasado",
+          "start": 17.17,
+          "end": 17.653
+        }
+      ]
+    },
+    {
+      "id": "04_efecto_halo",
+      "chapter": "04 / 14",
+      "title": "Efecto Halo",
+      "badge": "Una buena cualidad ilumina todo lo demás",
+      "example": "Ejemplo: Creer que alguien atractivo también es amable y brillante",
+      "accent_color": "#FFB703",
+      "image_file": "04_efecto_halo.png",
+      "start": 80.96,
+      "duration": 20.804,
+      "narration_offset": 0.55,
+      "narration_duration": 19.704,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\04_efecto_halo.wav",
+      "cues": [
+        {
+          "text": "Número cuatro el efecto halo Si alguien",
+          "start": 0.097,
+          "end": 3.396
+        },
+        {
+          "text": "tiene una característica positiva que salta a",
+          "start": 3.408,
+          "end": 5.731
+        },
+        {
+          "text": "la vista como ser atractivo carismático o",
+          "start": 5.743,
+          "end": 8.455
+        },
+        {
+          "text": "vestir bien tu cerebro automáticamente asume que",
+          "start": 8.467,
+          "end": 11.132
+        },
+        {
+          "text": "también es inteligente honesto y competente Por",
+          "start": 11.144,
+          "end": 14.634
+        },
+        {
+          "text": "eso las marcas pagan fortunas a celebridades",
+          "start": 14.646,
+          "end": 16.946
+        },
+        {
+          "text": "para vender productos que ni entienden",
+          "start": 16.958,
+          "end": 18.891
+        }
+      ]
+    },
+    {
+      "id": "05_anclaje",
+      "chapter": "05 / 14",
+      "title": "Efecto Anclaje",
+      "badge": "El primer número secuestra tu criterio",
+      "example": "Ejemplo: Ver 'Antes $200, ahora $99' y sentir que ahorraste",
+      "accent_color": "#2A9D8F",
+      "image_file": "05_anclaje.png",
+      "start": 101.764,
+      "duration": 19.028,
+      "narration_offset": 0.55,
+      "narration_duration": 17.928,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\05_anclaje.wav",
+      "cues": [
+        {
+          "text": "Número cinco el efecto anclaje Tu cerebro",
+          "start": 0.097,
+          "end": 3.408
+        },
+        {
+          "text": "se queda pegado al primer número que",
+          "start": 3.42,
+          "end": 5.094
+        },
+        {
+          "text": "ve y juzga todo lo demás comparándolo",
+          "start": 5.106,
+          "end": 7.17
+        },
+        {
+          "text": "con ese punto Si una chaqueta cuesta",
+          "start": 7.182,
+          "end": 9.953
+        },
+        {
+          "text": "noventa y nueve dólares te parece cara",
+          "start": 9.965,
+          "end": 11.863
+        },
+        {
+          "text": "pero si primero dice tachado doscientos dólares",
+          "start": 12.158,
+          "end": 14.564
+        },
+        {
+          "text": "de repente sientes que es la ganga",
+          "start": 14.823,
+          "end": 16.498
+        },
+        {
+          "text": "del siglo",
+          "start": 16.509,
+          "end": 17.099
+        }
+      ]
+    },
+    {
+      "id": "06_aversion_perdida",
+      "chapter": "06 / 14",
+      "title": "Aversión a la Pérdida",
+      "badge": "Perder duele el doble que ganar",
+      "example": "Ejemplo: Sufrir más por perder $20 que alegrarte por encontrar $20",
+      "accent_color": "#D62828",
+      "image_file": "06_aversion_perdida.png",
+      "start": 120.792,
+      "duration": 20.204,
+      "narration_offset": 0.55,
+      "narration_duration": 19.104,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\06_aversion_perdida.wav",
+      "cues": [
+        {
+          "text": "Número seis la aversión a la pérdida",
+          "start": 0.097,
+          "end": 2.409
+        },
+        {
+          "text": "Para tu cerebro perder veinte dólares duele",
+          "start": 3.219,
+          "end": 5.613
+        },
+        {
+          "text": "casi el doble que la alegría de",
+          "start": 5.625,
+          "end": 7.123
+        },
+        {
+          "text": "encontrarte veinte dólares en la calle Por",
+          "start": 7.134,
+          "end": 10.059
+        },
+        {
+          "text": "culpa de este sesgo tomamos decisiones súper",
+          "start": 10.071,
+          "end": 12.606
+        },
+        {
+          "text": "conservadoras aguantamos suscripciones inútiles y caemos fácil",
+          "start": 12.618,
+          "end": 16.415
+        },
+        {
+          "text": "en anuncios de última oportunidad",
+          "start": 16.427,
+          "end": 18.278
+        }
+      ]
+    },
+    {
+      "id": "07_superviviente",
+      "chapter": "07 / 14",
+      "title": "Sesgo del Superviviente",
+      "badge": "Solo ves a los que ganaron, nunca a los que cayeron",
+      "example": "Ejemplo: 'Dejó la universidad y se hizo millonario'",
+      "accent_color": "#457B9D",
+      "image_file": "07_superviviente.png",
+      "start": 140.996,
+      "duration": 19.652,
+      "narration_offset": 0.55,
+      "narration_duration": 18.552,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\07_superviviente.wav",
+      "cues": [
+        {
+          "text": "Número siete el sesgo del superviviente Consiste",
+          "start": 0.097,
+          "end": 3.891
+        },
+        {
+          "text": "en sacar conclusiones mirando únicamente a los",
+          "start": 3.903,
+          "end": 6.156
+        },
+        {
+          "text": "casos de éxito y olvidando a los",
+          "start": 6.167,
+          "end": 7.759
+        },
+        {
+          "text": "miles que fracasaron haciendo exactamente lo mismo",
+          "start": 7.771,
+          "end": 10.377
+        },
+        {
+          "text": "Todos conocemos al famoso que dejó la",
+          "start": 11.191,
+          "end": 13.078
+        },
+        {
+          "text": "universidad y se volvió multimillonario pero nadie",
+          "start": 13.09,
+          "end": 15.849
+        },
+        {
+          "text": "entrevista a los cien mil que quebraron",
+          "start": 15.861,
+          "end": 17.736
+        }
+      ]
+    },
+    {
+      "id": "08_baader_meinhof",
+      "chapter": "08 / 14",
+      "title": "Efecto Baader-Meinhof",
+      "badge": "Lo aprendes hoy y aparece en todas partes",
+      "example": "Ejemplo: Querer un auto rojo y de golpe ver autos rojos en cada esquina",
+      "accent_color": "#8338EC",
+      "image_file": "08_baader_meinhof.png",
+      "start": 160.648,
+      "duration": 19.628,
+      "narration_offset": 0.55,
+      "narration_duration": 18.528,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\08_baader_meinhof.wav",
+      "cues": [
+        {
+          "text": "Número ocho el efecto Baader-Meinhof o ilusión",
+          "start": 0.097,
+          "end": 3.222
+        },
+        {
+          "text": "de frecuencia Aprendes una palabra nueva o",
+          "start": 3.234,
+          "end": 6.167
+        },
+        {
+          "text": "piensas en comprarte un auto rojo y",
+          "start": 6.179,
+          "end": 8.302
+        },
+        {
+          "text": "mágicamente empiezas a verlo por todas partes",
+          "start": 8.314,
+          "end": 10.991
+        },
+        {
+          "text": "No es que el universo haya cambiado",
+          "start": 11.804,
+          "end": 13.526
+        },
+        {
+          "text": "ni que te estén espiando es que",
+          "start": 13.538,
+          "end": 15.248
+        },
+        {
+          "text": "tu cerebro acaba de activar el filtro",
+          "start": 15.259,
+          "end": 16.981
+        },
+        {
+          "text": "para notarlo",
+          "start": 16.993,
+          "end": 17.712
+        }
+      ]
+    },
+    {
+      "id": "09_espectador",
+      "chapter": "09 / 14",
+      "title": "Efecto Espectador",
+      "badge": "Más gente mirando = Menos gente ayudando",
+      "example": "Ejemplo: Todos piensan 'seguro alguien más ya llamó a emergencias'",
+      "accent_color": "#FB5607",
+      "image_file": "09_espectador.png",
+      "start": 180.276,
+      "duration": 22.58,
+      "narration_offset": 0.55,
+      "narration_duration": 21.48,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\09_espectador.wav",
+      "cues": [
+        {
+          "text": "Número nueve el efecto espectador Uno pensaría",
+          "start": 0.097,
+          "end": 3.809
+        },
+        {
+          "text": "que si te pasa algo en una",
+          "start": 3.821,
+          "end": 5.071
+        },
+        {
+          "text": "plaza llena de gente te ayudarían más",
+          "start": 5.083,
+          "end": 7.276
+        },
+        {
+          "text": "rápido Pues ocurre lo contrario Cuando hay",
+          "start": 7.288,
+          "end": 10.979
+        },
+        {
+          "text": "muchas personas mirando la responsabilidad se divide",
+          "start": 10.991,
+          "end": 13.962
+        },
+        {
+          "text": "y todos asumen que alguien más va",
+          "start": 13.974,
+          "end": 15.825
+        },
+        {
+          "text": "a actuar Si necesitas ayuda señala a",
+          "start": 15.837,
+          "end": 19.269
+        },
+        {
+          "text": "una persona específica",
+          "start": 19.281,
+          "end": 20.66
+        }
+      ]
+    },
+    {
+      "id": "10_retrospectiva",
+      "chapter": "10 / 14",
+      "title": "Sesgo de Retrospectiva",
+      "badge": "El famoso 'yo ya sabía que iba a pasar'",
+      "example": "Ejemplo: Jurar que predijiste el final después de conocer el resultado",
+      "accent_color": "#0077B6",
+      "image_file": "10_retrospectiva.png",
+      "start": 202.856,
+      "duration": 19.844,
+      "narration_offset": 0.55,
+      "narration_duration": 18.744,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\10_retrospectiva.wav",
+      "cues": [
+        {
+          "text": "Número diez el sesgo de retrospectiva Es",
+          "start": 0.097,
+          "end": 3.597
+        },
+        {
+          "text": "esa sensación mágica de mirar al pasado",
+          "start": 3.608,
+          "end": 5.637
+        },
+        {
+          "text": "después de saber el resultado y convencerte",
+          "start": 5.649,
+          "end": 7.795
+        },
+        {
+          "text": "de que era súper obvio desde el",
+          "start": 7.807,
+          "end": 9.245
+        },
+        {
+          "text": "principio Cuando cae una empresa o falla",
+          "start": 9.257,
+          "end": 12.123
+        },
+        {
+          "text": "un penal de repente todos son profetas",
+          "start": 12.134,
+          "end": 14.387
+        },
+        {
+          "text": "diciendo yo te lo dije aunque antes",
+          "start": 14.399,
+          "end": 16.651
+        },
+        {
+          "text": "nadie tenía ni idea",
+          "start": 16.663,
+          "end": 17.925
+        }
+      ]
+    },
+    {
+      "id": "11_spotlight",
+      "chapter": "11 / 14",
+      "title": "Efecto Spotlight (Foco)",
+      "badge": "Crees que todos te miran, pero nadie se fijó",
+      "example": "Ejemplo: Sufrir todo el día por una mancha diminuta en tu camisa",
+      "accent_color": "#FF006E",
+      "image_file": "11_spotlight.png",
+      "start": 222.7,
+      "duration": 18.404,
+      "narration_offset": 0.55,
+      "narration_duration": 17.304,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\11_spotlight.wav",
+      "cues": [
+        {
+          "text": "Número once el efecto spotlight o efecto",
+          "start": 0.097,
+          "end": 2.656
+        },
+        {
+          "text": "foco Te tropiezas en la calle o",
+          "start": 2.668,
+          "end": 5.083
+        },
+        {
+          "text": "te sale un gallo hablando y sientes",
+          "start": 5.094,
+          "end": 6.733
+        },
+        {
+          "text": "que un reflector gigante te apunta y",
+          "start": 6.745,
+          "end": 8.443
+        },
+        {
+          "text": "todos se están burlando La verdad liberadora",
+          "start": 8.455,
+          "end": 11.616
+        },
+        {
+          "text": "es que la gente está demasiado ocupada",
+          "start": 11.627,
+          "end": 13.443
+        },
+        {
+          "text": "pensando en sus propios errores como para",
+          "start": 13.455,
+          "end": 15.472
+        },
+        {
+          "text": "notar los tuyos",
+          "start": 15.483,
+          "end": 16.486
+        }
+      ]
+    },
+    {
+      "id": "12_efecto_ikea",
+      "chapter": "12 / 14",
+      "title": "Efecto IKEA",
+      "badge": "Lo amas más solo porque tú lo armaste",
+      "example": "Ejemplo: Tu mueble chueco vale oro porque te costó 3 horas y sudor",
+      "accent_color": "#0096C7",
+      "image_file": "12_efecto_ikea.png",
+      "start": 241.104,
+      "duration": 19.628,
+      "narration_offset": 0.55,
+      "narration_duration": 18.528,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\12_efecto_ikea.wav",
+      "cues": [
+        {
+          "text": "Número doce el efecto IKEA Cuando participas",
+          "start": 0.097,
+          "end": 3.726
+        },
+        {
+          "text": "creando o armando algo con tus propias",
+          "start": 3.738,
+          "end": 5.767
+        },
+        {
+          "text": "manos automáticamente le das mucho más valor",
+          "start": 5.778,
+          "end": 8.502
+        },
+        {
+          "text": "del que realmente tiene Ese estante que",
+          "start": 8.514,
+          "end": 11.38
+        },
+        {
+          "text": "armaste en tres horas y quedó un",
+          "start": 11.392,
+          "end": 12.936
+        },
+        {
+          "text": "poquito chueco te parece una obra maestra",
+          "start": 12.948,
+          "end": 15.177
+        },
+        {
+          "text": "aunque un extraño no pagaría ni la",
+          "start": 15.425,
+          "end": 17.241
+        },
+        {
+          "text": "mitad",
+          "start": 17.252,
+          "end": 17.701
+        }
+      ]
+    },
+    {
+      "id": "13_efecto_arrastre",
+      "chapter": "13 / 14",
+      "title": "Efecto Arrastre (Rebaño)",
+      "badge": "Si todos hacen fila, seguro vale la pena",
+      "example": "Ejemplo: Elegir el restaurante lleno e ignorar el vacío de al lado",
+      "accent_color": "#2EC4B6",
+      "image_file": "13_efecto_arrastre.png",
+      "start": 260.732,
+      "duration": 20.204,
+      "narration_offset": 0.55,
+      "narration_duration": 19.104,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\13_efecto_arrastre.wav",
+      "cues": [
+        {
+          "text": "Número trece el efecto arrastre o efecto",
+          "start": 0.097,
+          "end": 2.845
+        },
+        {
+          "text": "rebaño Nuestro cerebro evolutivo piensa que si",
+          "start": 2.857,
+          "end": 6.002
+        },
+        {
+          "text": "mucha gente está haciendo algo debe ser",
+          "start": 6.014,
+          "end": 8.231
+        },
+        {
+          "text": "seguro y correcto Por eso nos formamos",
+          "start": 8.243,
+          "end": 11.026
+        },
+        {
+          "text": "en el restaurante con fila larguísima compramos",
+          "start": 11.038,
+          "end": 13.667
+        },
+        {
+          "text": "cosas solo porque están de moda y",
+          "start": 13.679,
+          "end": 15.401
+        },
+        {
+          "text": "a veces repetimos opiniones sin siquiera revisarlas",
+          "start": 15.413,
+          "end": 18.29
+        }
+      ]
+    },
+    {
+      "id": "14_punto_ciego",
+      "chapter": "14 / 14",
+      "title": "Sesgo del Punto Ciego",
+      "badge": "Todos tienen sesgos... menos yo",
+      "example": "Ejemplo: Pensar en tus amigos durante todo este video, pero no en ti",
+      "accent_color": "#9B5DE5",
+      "image_file": "14_punto_ciego.png",
+      "start": 280.936,
+      "duration": 20.66,
+      "narration_offset": 0.55,
+      "narration_duration": 19.56,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\14_punto_ciego.wav",
+      "cues": [
+        {
+          "text": "Y número catorce el jefe final el",
+          "start": 0.097,
+          "end": 2.538
+        },
+        {
+          "text": "sesgo del punto ciego Es la increíble",
+          "start": 2.55,
+          "end": 5.425
+        },
+        {
+          "text": "habilidad de detectar todos estos errores mentales",
+          "start": 5.436,
+          "end": 7.972
+        },
+        {
+          "text": "en tus amigos tu familia y en",
+          "start": 7.984,
+          "end": 9.8
+        },
+        {
+          "text": "gente de internet mientras estás convencido de",
+          "start": 9.811,
+          "end": 12.382
+        },
+        {
+          "text": "que tú eres súper objetivo e inmune",
+          "start": 12.394,
+          "end": 14.41
+        },
+        {
+          "text": "Spoiler si pensaste eso hoy acabas de",
+          "start": 15.236,
+          "end": 18.007
+        },
+        {
+          "text": "caer en él",
+          "start": 18.019,
+          "end": 18.715
+        }
+      ]
+    },
+    {
+      "id": "15_outro",
+      "chapter": "FIN",
+      "title": "¿CUÁL TE ATRAPÓ HOY?",
+      "badge": "Dudar 2 segundos te ahorra miles de errores",
+      "example": "Comenta tu sesgo favorito y suscríbete para más",
+      "accent_color": "#E63946",
+      "image_file": "15_outro.png",
+      "start": 301.596,
+      "duration": 20.084,
+      "narration_offset": 0.55,
+      "narration_duration": 18.984,
+      "wav_path": "c:\\Projects\\Repuestos\\paint-explainer-sesgos\\assets\\audio\\15_outro.wav",
+      "cues": [
+        {
+          "text": "Ahora ya conoces los catorce trucos favoritos",
+          "start": 0.097,
+          "end": 2.538
+        },
+        {
+          "text": "de tu cerebro para engañarte No puedes",
+          "start": 2.55,
+          "end": 5.307
+        },
+        {
+          "text": "eliminar los sesgos por completo pero conocerlos",
+          "start": 5.318,
+          "end": 8.019
+        },
+        {
+          "text": "te da un superpoder pausar dos segundos",
+          "start": 8.031,
+          "end": 10.354
+        },
+        {
+          "text": "antes de decidir Cuéntame en los comentarios",
+          "start": 10.366,
+          "end": 13.361
+        },
+        {
+          "text": "cuál de estos te atrapó hoy y",
+          "start": 13.373,
+          "end": 15.083
+        },
+        {
+          "text": "suscríbete para seguir destapando cómo funciona tu",
+          "start": 15.094,
+          "end": 17.748
+        },
+        {
+          "text": "mente",
+          "start": 17.759,
+          "end": 18.149
+        }
+      ]
+    }
+  ]
+}

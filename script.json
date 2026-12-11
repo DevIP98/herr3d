@@ -1,0 +1,167 @@
+{
+  "video_title": "Todos los Sesgos Cognitivos que Engañan tu Cerebro",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "+6%",
+  "scenes": [
+    {
+      "id": "00_intro",
+      "chapter": "INTRO",
+      "title": "TU CEREBRO TE MIENTE",
+      "badge": "Atajos mentales = Sesgos cognitivos",
+      "example": "14 trampas que usas todos los días sin darte cuenta",
+      "accent_color": "#E63946",
+      "image_file": "00_intro.png",
+      "narration": "Tu cerebro cree que es una supercomputadora súper racional... pero en realidad es un flojo que toma atajos todo el día para ahorrar energía. A esos atajos los llamamos sesgos cognitivos, y están hackeando tus decisiones ahora mismo. Aquí tienes los catorce sesgos que más engañan tu mente, explicados súper fácil."
+    },
+    {
+      "id": "01_confirmacion",
+      "chapter": "01 / 14",
+      "title": "Sesgo de Confirmación",
+      "badge": "Solo escuchas lo que te da la razón",
+      "example": "Ejemplo: Googlear 'por qué tengo razón' en una discusión",
+      "accent_color": "#E63946",
+      "image_file": "01_confirmacion.png",
+      "narration": "Número uno: el sesgo de confirmación. Cuando ya crees algo, tu cerebro se convierte en un abogado tramposo. Solo busca pruebas que confirmen tu idea e ignora por completo las que te contradicen. Por eso dos personas pueden leer la misma noticia y salir todavía más convencidas de cosas totalmente opuestas."
+    },
+    {
+      "id": "02_dunning_kruger",
+      "chapter": "02 / 14",
+      "title": "Efecto Dunning-Kruger",
+      "badge": "Menos sabes = Más experto te crees",
+      "example": "Ejemplo: Ver un video de 5 minutos y dar cátedra en la cena",
+      "accent_color": "#F77F00",
+      "image_file": "02_dunning_kruger.png",
+      "narration": "Número dos: el efecto Dunning-Kruger. Básicamente, cuanto menos sabes de un tema, más fácil te parece y más experto te sientes. El que vio un tutorial ayer habla con total seguridad, mientras el experto con diez años de experiencia duda de todo, porque sí entiende lo complicado que es el asunto."
+    },
+    {
+      "id": "03_costo_hundido",
+      "chapter": "03 / 14",
+      "title": "Falacia del Costo Hundido",
+      "badge": "No sueltas algo malo por lo que ya invertiste",
+      "example": "Ejemplo: Terminar una película horrible solo porque pagaste el boleto",
+      "accent_color": "#3A86FF",
+      "image_file": "03_costo_hundido.png",
+      "narration": "Número tres: la falacia del costo hundido. Es seguir metiendo tiempo, dinero o energía en algo que ya sabes que no funciona, solo porque ya invertiste demasiado. Te quedas en una película malísima porque pagaste la entrada, o sigues en un proyecto roto para no sentir que perdiste el pasado."
+    },
+    {
+      "id": "04_efecto_halo",
+      "chapter": "04 / 14",
+      "title": "Efecto Halo",
+      "badge": "Una buena cualidad ilumina todo lo demás",
+      "example": "Ejemplo: Creer que alguien atractivo también es amable y brillante",
+      "accent_color": "#FFB703",
+      "image_file": "04_efecto_halo.png",
+      "narration": "Número cuatro: el efecto halo. Si alguien tiene una característica positiva que salta a la vista, como ser atractivo, carismático o vestir bien, tu cerebro automáticamente asume que también es inteligente, honesto y competente. Por eso las marcas pagan fortunas a celebridades para vender productos que ni entienden."
+    },
+    {
+      "id": "05_anclaje",
+      "chapter": "05 / 14",
+      "title": "Efecto Anclaje",
+      "badge": "El primer número secuestra tu criterio",
+      "example": "Ejemplo: Ver 'Antes $200, ahora $99' y sentir que ahorraste",
+      "accent_color": "#2A9D8F",
+      "image_file": "05_anclaje.png",
+      "narration": "Número cinco: el efecto anclaje. Tu cerebro se queda pegado al primer número que ve y juzga todo lo demás comparándolo con ese punto. Si una chaqueta cuesta noventa y nueve dólares te parece cara; pero si primero dice tachado doscientos dólares, de repente sientes que es la ganga del siglo."
+    },
+    {
+      "id": "06_aversion_perdida",
+      "chapter": "06 / 14",
+      "title": "Aversión a la Pérdida",
+      "badge": "Perder duele el doble que ganar",
+      "example": "Ejemplo: Sufrir más por perder $20 que alegrarte por encontrar $20",
+      "accent_color": "#D62828",
+      "image_file": "06_aversion_perdida.png",
+      "narration": "Número seis: la aversión a la pérdida. Para tu cerebro, perder veinte dólares duele casi el doble que la alegría de encontrarte veinte dólares en la calle. Por culpa de este sesgo, tomamos decisiones súper conservadoras, aguantamos suscripciones inútiles y caemos fácil en anuncios de última oportunidad."
+    },
+    {
+      "id": "07_superviviente",
+      "chapter": "07 / 14",
+      "title": "Sesgo del Superviviente",
+      "badge": "Solo ves a los que ganaron, nunca a los que cayeron",
+      "example": "Ejemplo: 'Dejó la universidad y se hizo millonario'",
+      "accent_color": "#457B9D",
+      "image_file": "07_superviviente.png",
+      "narration": "Número siete: el sesgo del superviviente. Consiste en sacar conclusiones mirando únicamente a los casos de éxito y olvidando a los miles que fracasaron haciendo exactamente lo mismo. Todos conocemos al famoso que dejó la universidad y se volvió multimillonario, pero nadie entrevista a los cien mil que quebraron."
+    },
+    {
+      "id": "08_baader_meinhof",
+      "chapter": "08 / 14",
+      "title": "Efecto Baader-Meinhof",
+      "badge": "Lo aprendes hoy y aparece en todas partes",
+      "example": "Ejemplo: Querer un auto rojo y de golpe ver autos rojos en cada esquina",
+      "accent_color": "#8338EC",
+      "image_file": "08_baader_meinhof.png",
+      "narration": "Número ocho: el efecto Baader-Meinhof, o ilusión de frecuencia. Aprendes una palabra nueva o piensas en comprarte un auto rojo, y mágicamente empiezas a verlo por todas partes. No es que el universo haya cambiado ni que te estén espiando; es que tu cerebro acaba de activar el filtro para notarlo."
+    },
+    {
+      "id": "09_espectador",
+      "chapter": "09 / 14",
+      "title": "Efecto Espectador",
+      "badge": "Más gente mirando = Menos gente ayudando",
+      "example": "Ejemplo: Todos piensan 'seguro alguien más ya llamó a emergencias'",
+      "accent_color": "#FB5607",
+      "image_file": "09_espectador.png",
+      "narration": "Número nueve: el efecto espectador. Uno pensaría que si te pasa algo en una plaza llena de gente, te ayudarían más rápido. Pues ocurre lo contrario. Cuando hay muchas personas mirando, la responsabilidad se divide y todos asumen que alguien más va a actuar. Si necesitas ayuda, señala a una persona específica."
+    },
+    {
+      "id": "10_retrospectiva",
+      "chapter": "10 / 14",
+      "title": "Sesgo de Retrospectiva",
+      "badge": "El famoso 'yo ya sabía que iba a pasar'",
+      "example": "Ejemplo: Jurar que predijiste el final después de conocer el resultado",
+      "accent_color": "#0077B6",
+      "image_file": "10_retrospectiva.png",
+      "narration": "Número diez: el sesgo de retrospectiva. Es esa sensación mágica de mirar al pasado después de saber el resultado y convencerte de que era súper obvio desde el principio. Cuando cae una empresa o falla un penal, de repente todos son profetas diciendo 'yo te lo dije', aunque antes nadie tenía ni idea."
+    },
+    {
+      "id": "11_spotlight",
+      "chapter": "11 / 14",
+      "title": "Efecto Spotlight (Foco)",
+      "badge": "Crees que todos te miran, pero nadie se fijó",
+      "example": "Ejemplo: Sufrir todo el día por una mancha diminuta en tu camisa",
+      "accent_color": "#FF006E",
+      "image_file": "11_spotlight.png",
+      "narration": "Número once: el efecto spotlight o efecto foco. Te tropiezas en la calle o te sale un gallo hablando y sientes que un reflector gigante te apunta y todos se están burlando. La verdad liberadora es que la gente está demasiado ocupada pensando en sus propios errores como para notar los tuyos."
+    },
+    {
+      "id": "12_efecto_ikea",
+      "chapter": "12 / 14",
+      "title": "Efecto IKEA",
+      "badge": "Lo amas más solo porque tú lo armaste",
+      "example": "Ejemplo: Tu mueble chueco vale oro porque te costó 3 horas y sudor",
+      "accent_color": "#0096C7",
+      "image_file": "12_efecto_ikea.png",
+      "narration": "Número doce: el efecto IKEA. Cuando participas creando o armando algo con tus propias manos, automáticamente le das mucho más valor del que realmente tiene. Ese estante que armaste en tres horas y quedó un poquito chueco te parece una obra maestra, aunque un extraño no pagaría ni la mitad."
+    },
+    {
+      "id": "13_efecto_arrastre",
+      "chapter": "13 / 14",
+      "title": "Efecto Arrastre (Rebaño)",
+      "badge": "Si todos hacen fila, seguro vale la pena",
+      "example": "Ejemplo: Elegir el restaurante lleno e ignorar el vacío de al lado",
+      "accent_color": "#2EC4B6",
+      "image_file": "13_efecto_arrastre.png",
+      "narration": "Número trece: el efecto arrastre, o efecto rebaño. Nuestro cerebro evolutivo piensa que si mucha gente está haciendo algo, debe ser seguro y correcto. Por eso nos formamos en el restaurante con fila larguísima, compramos cosas solo porque están de moda y a veces repetimos opiniones sin siquiera revisarlas."
+    },
+    {
+      "id": "14_punto_ciego",
+      "chapter": "14 / 14",
+      "title": "Sesgo del Punto Ciego",
+      "badge": "Todos tienen sesgos... menos yo",
+      "example": "Ejemplo: Pensar en tus amigos durante todo este video, pero no en ti",
+      "accent_color": "#9B5DE5",
+      "image_file": "14_punto_ciego.png",
+      "narration": "Y número catorce, el jefe final: el sesgo del punto ciego. Es la increíble habilidad de detectar todos estos errores mentales en tus amigos, tu familia y en gente de internet... mientras estás convencido de que tú eres súper objetivo e inmune. Spoiler: si pensaste eso hoy, acabas de caer en él."
+    },
+    {
+      "id": "15_outro",
+      "chapter": "FIN",
+      "title": "¿CUÁL TE ATRAPÓ HOY?",
+      "badge": "Dudar 2 segundos te ahorra miles de errores",
+      "example": "Comenta tu sesgo favorito y suscríbete para más",
+      "accent_color": "#E63946",
+      "image_file": "15_outro.png",
+      "narration": "Ahora ya conoces los catorce trucos favoritos de tu cerebro para engañarte. No puedes eliminar los sesgos por completo, pero conocerlos te da un superpoder: pausar dos segundos antes de decidir. Cuéntame en los comentarios cuál de estos te atrapó hoy, y suscríbete para seguir destapando cómo funciona tu mente."
+    }
+  ]
+}

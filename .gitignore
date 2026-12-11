@@ -1,0 +1,6 @@
+# Intermediate audio WAVs and rendered MP4 videos (kept locally, not tracked in Git)
+assets/audio/*.wav
+output/master_audio*.wav
+*.mp4
+__pycache__/
+*.pyc
